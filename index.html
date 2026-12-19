@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lift log</title>
+<meta name="description" content="A personal strength-training log: weight, reps and RIR per set, progression targets, notes, history and progress charts. Works offline.">
+<meta name="theme-color" content="#141517">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Lift log">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+<button id="upd" hidden>New version ready — tap to update</button>
+<div class="wrap"><h1><i></i>Lift log</h1>
+<button id="gear" data-act="settings" aria-label="Settings"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></button></div>
+</header>
+<main class="wrap">
+<section id="v-workout"><p class="empty">Loading…</p></section>
+<section id="v-history" hidden></section>
+<section id="v-progress" hidden></section>
+</main>
+<div id="rest" hidden><div class="in"><span id="rest-t">2:00</span><small>Rest</small><button data-act="rest-">−15s</button><button data-act="rest+">+15s</button><button data-act="restSkip">Skip</button><div id="rest-bar"></div></div></div>
+<nav><div class="wrap"><button data-tab="workout" aria-current="true">Workout</button><button data-tab="history">History</button><button data-tab="progress">Progress</button></div></nav>
+<div id="sheet" hidden><div class="sh-bg" data-act="close"></div><div id="sh-box" role="dialog" aria-modal="true"></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="file" accept=".json,.csv,.tsv,.txt,application/json,text/csv,text/plain" hidden>
+<script src="app.js"></script>
+</body>
+</html>
