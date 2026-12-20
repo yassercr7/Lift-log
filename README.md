@@ -42,6 +42,8 @@ Weights are always stored in **kg**. They are converted for display, so switchin
 
 **Backup file:** `{app:'lift-log', format:2, version, exported, docs:[…]}`. A file Claude makes from notes uses the same format, with `source:'claude-import'` and `imported` set on its sessions.
 
+**Imported history (`seed.enc`):** the repo is public, so plain history is never committed (`seed.json` is git-ignored). `seed.enc` is that backup-format JSON encrypted with AES-256-GCM: 12-byte IV followed by ciphertext and tag. The 43-character base64url key is never stored in the repo; Yass pastes it once on the start screen (shown while the log has no workouts). If workouts already exist, only documents with new ids are added.
+
 ## Progression rules
 
 `suggest()` handles targets between sessions. It uses the most recent session for the exercise, skipping workouts, exercises and sets marked "don't count", as well as deloads.

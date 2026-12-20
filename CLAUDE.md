@@ -8,3 +8,4 @@ This is Yass's personal workout app. It's a static web app on GitHub Pages and i
 - It's used one-handed at the gym on an iPhone. Tap targets ≥ 44px, inputs at 16px (otherwise iOS zooms in), and safe-area padding.
 - Test before pushing. Run app.js under jsdom with `ResizeObserver` and `Blob.prototype.text` stubbed; IndexedDB falls back to localStorage there. Walk through: start a workout, log sets, finish, history, edit, progress, back up, restore.
 - To turn his notes into history, produce a backup-format file (`app:'lift-log'`, `source:'claude-import'`, sessions with `imported` set, weights in kg). He imports it from Settings → Import or restore a file.
+- The repo is public. Never commit plain workout history or notes (they mention injuries and places). Imported history ships only as `seed.enc` (see README); never commit its key.

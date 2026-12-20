@@ -142,6 +142,7 @@ nav button[aria-current=true]::before{content:"";width:22px;height:3px;border-ra
 #sh-box p{margin:0 0 12px}
 #sh-box .lab{font-size:14px;font-weight:650;margin:14px 0 8px}
 .chips{display:flex;gap:6px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+.chips .chip{flex:none;min-height:44px}
 .pk{display:flex;flex-direction:column;align-items:flex-start;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;padding:10px 2px}
 .create{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:6px 0 10px}
 .create b,.create button{grid-column:1/-1}
@@ -153,3 +154,29 @@ nav button[aria-current=true]::before{content:"";width:22px;height:3px;border-ra
 .prs li b{color:var(--acc-ink)}
 #toast{position:fixed;left:50%;bottom:calc(150px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;z-index:10;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw;text-align:center}
 #toast.on{opacity:1}
+
+/* split days, mesocycles */
+.meso{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px 12px 14px;margin-bottom:12px}
+.meso>div{flex:1;display:flex;flex-direction:column;gap:2px}
+.meso i{display:block;height:5px;border-radius:3px;margin-top:6px;background:linear-gradient(90deg,var(--acc) var(--p),var(--line) var(--p))}
+.hero .up{color:inherit;opacity:.65;font-size:13px;text-transform:none}
+.hero h2{max-width:none;font-size:30px;margin-top:2px}
+.hero p{margin:8px 0 10px}
+.tl{margin:0 0 14px;padding:0 0 0 20px;font-size:15px;line-height:1.6;max-width:30ch}
+.tl span{opacity:.6;font-variant-numeric:tabular-nums}
+.rot{background:rgb(255 79 0/.16);border-radius:10px;padding:8px 10px;font-size:14px;opacity:1!important}
+.days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.dayb{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:10px 12px;min-height:72px;gap:1px}
+.dayb small{font-size:12.5px}
+.tag.old{border:1px solid var(--warn);color:var(--warn)}
+.plan{list-style:none;margin:0 0 10px;padding:0}
+.plan li{display:flex;align-items:center;gap:2px;border-bottom:1px solid var(--line);padding:6px 0}
+.plan li>div{flex:1;display:flex;flex-direction:column}
+.plan .x{min-width:36px;font-size:17px;color:var(--ink)}
+.lnk{border:0;background:none;padding:0;min-height:0;font:inherit;color:var(--acc-ink);text-decoration:underline}
+.old{color:var(--warn);font-weight:600}
+.dn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.dn label{font-size:13px;color:var(--mute);display:flex;flex-direction:column;gap:4px}
+
+.opt button:disabled{opacity:.35}
+.pk.alt{border-left:3px solid var(--acc);padding-left:10px}
