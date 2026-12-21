@@ -180,3 +180,4 @@ nav button[aria-current=true]::before{content:"";width:22px;height:3px;border-ra
 
 .opt button:disabled{opacity:.35}
 .pk.alt{border-left:3px solid var(--acc);padding-left:10px}
+.hero button:not(.pri){background:transparent;color:inherit;border-color:currentColor;opacity:.9}

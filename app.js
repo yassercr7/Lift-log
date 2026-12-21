@@ -2,7 +2,7 @@
 /* Lift log — standalone strength-training log. All data lives on this device (IndexedDB).
    See README.md for the data model, progression rules and how to release a new version. */
 {
-const VERSION='2.1.2';
+const VERSION='2.1.3';
 
 /* ================= library ================= */
 // [name, muscle, type (c = compound, i = isolation), barbell]
